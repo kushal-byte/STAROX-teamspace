@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kushal-byte/STAROX-teamspace/actions/workflows/ci.yml"><img src="https://github.com/kushal-byte/STAROX-teamspace/actions/workflows/ci.yml/badge.svg" alt="Tests" /></a>
+  <a href="https://github.com/kushal-byte/STAROX-teamspace/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/kushal-byte/STAROX-teamspace/ci.yml?branch=main&label=tests" alt="Tests" /></a>
   <a href="#license"><img src="https://img.shields.io/badge/license-AGPL--3.0-1389d6" alt="License: AGPL-3.0" /></a>
   <img src="https://img.shields.io/badge/open_source-self--hosted-0b1220" alt="Open source and self-hosted" />
   <img src="https://img.shields.io/badge/run_with-Docker-2496ed?logo=docker&logoColor=white" alt="Run with Docker" />
@@ -22,13 +22,11 @@
 
 Most teams plan in one app and talk in another, then spend the day copying links between them. Teamspace puts both in one window: **Ops** for the work, **Wire** for the conversation. It's open source, and you run it yourself.
 
-| | |
-| --- | --- |
-| ⚡ **One clear next step** | Ops opens on the task you should do next, not on a wall of tickets. |
-| ⌨️ **Type it like you'd say it** | `Book the photographer tomorrow !high` becomes a task with a date and a priority. |
-| 🔥 **A reason to finish** | Points, a small daily goal, streaks and badges. |
-| 💬 **Chat that knows your tasks** | Drop any task, sprint or goal into a channel as a card. |
-| 🏠 **Yours to run** | Your server and your database. No seat limits, no paid tier, no analytics. |
+- ⚡ **One clear next step.** Ops opens on the task you should do next, not on a wall of tickets.
+- ⌨️ **Type it like you'd say it.** `Book the photographer tomorrow !high` becomes a task with a date and a priority.
+- 🔥 **A reason to finish.** Points, a small daily goal, streaks and badges.
+- 💬 **Chat that knows your tasks.** Drop any task, sprint or goal into a channel as a card.
+- 🏠 **Yours to run.** Your server and your database. No seat limits, no paid tier, no analytics.
 
 ## See it work
 
@@ -43,24 +41,41 @@ Most teams plan in one app and talk in another, then spend the day copying links
 5. **Put the work in the conversation.** Press **+**, pick a task, and it lands in the chat as a card.
 6. **Let it show new people around.** A one-minute guide points at the real screen. Skip it, or replay it later from the account menu.
 
+### A closer look
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/media/ops-today.jpg"><img src="docs/media/ops-today.jpg" width="100%" alt="Today" /></a><br /><b>Today.</b> Your next task, goal and streak.</td>
+    <td width="50%" valign="top"><a href="docs/media/ops-board.jpg"><img src="docs/media/ops-board.jpg" width="100%" alt="Board" /></a><br /><b>Board.</b> Four columns, or make your own.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/media/wire-channel.jpg"><img src="docs/media/wire-channel.jpg" width="100%" alt="A channel" /></a><br /><b>Channel.</b> Task cards sit next to the talk about them.</td>
+    <td width="50%" valign="top"><a href="docs/media/wire-thread.jpg"><img src="docs/media/wire-thread.jpg" width="100%" alt="A thread" /></a><br /><b>Thread.</b> Side talk stays to the side.</td>
+  </tr>
+</table>
+
 <details>
-<summary><b>More screens</b>: roadmap, calendar, timeline, meetings, dark mode</summary>
+<summary><b>More screens</b>: plan, roadmap, calendar, timeline, tasks, meetings, connectors, dark mode</summary>
 <br />
 
-| | |
-| --- | --- |
-| ![Today](docs/media/ops-today.jpg) | ![Today in dark mode](docs/media/ops-today-dark.jpg) |
-| **Today.** Your next task, goal and streak. | **Dark mode**, everywhere. |
-| ![Board](docs/media/ops-board.jpg) | ![Plan](docs/media/ops-plan.jpg) |
-| **Board.** Four columns, or make your own. | **Plan.** Drag work into a sprint when you commit to it. |
-| ![Roadmap](docs/media/ops-roadmap.jpg) | ![Calendar](docs/media/ops-calendar.jpg) |
-| **Roadmap.** Now, next and later, with a page you can share. | **Calendar.** Due dates beside your Google or Outlook meetings. |
-| ![Timeline](docs/media/ops-timeline.jpg) | ![A task](docs/media/ops-task.jpg) |
-| **Timeline.** Sprints and tasks across the months. | **Task.** Subtasks, comments, files and time. |
-| ![A channel](docs/media/wire-channel.jpg) | ![A thread](docs/media/wire-thread.jpg) |
-| **Channel.** Task cards sit next to the talk about them. | **Thread.** Side talk stays to the side. |
-| ![Meetings](docs/media/wire-meetings.jpg) | ![Connectors](docs/media/connectors.jpg) |
-| **Meetings.** Jitsi in one click, or your own Meet, Zoom or Teams link. | **Connectors.** Slack, Jira, GitHub and more. |
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/media/ops-today-dark.jpg"><img src="docs/media/ops-today-dark.jpg" width="100%" alt="Today in dark mode" /></a><br /><b>Dark mode</b>, everywhere.</td>
+    <td width="50%" valign="top"><a href="docs/media/ops-plan.jpg"><img src="docs/media/ops-plan.jpg" width="100%" alt="Plan" /></a><br /><b>Plan.</b> Drag work into a sprint when you commit to it.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/media/ops-roadmap.jpg"><img src="docs/media/ops-roadmap.jpg" width="100%" alt="Roadmap" /></a><br /><b>Roadmap.</b> Now, next and later, with a page you can share.</td>
+    <td width="50%" valign="top"><a href="docs/media/ops-calendar.jpg"><img src="docs/media/ops-calendar.jpg" width="100%" alt="Calendar" /></a><br /><b>Calendar.</b> Due dates beside your Google or Outlook meetings.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/media/ops-timeline.jpg"><img src="docs/media/ops-timeline.jpg" width="100%" alt="Timeline" /></a><br /><b>Timeline.</b> Sprints and tasks across the months.</td>
+    <td width="50%" valign="top"><a href="docs/media/ops-task.jpg"><img src="docs/media/ops-task.jpg" width="100%" alt="A task" /></a><br /><b>Task.</b> Subtasks, comments, files and time.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/media/wire-meetings.jpg"><img src="docs/media/wire-meetings.jpg" width="100%" alt="Meetings" /></a><br /><b>Meetings.</b> Jitsi in one click, or your own Meet, Zoom or Teams link.</td>
+    <td width="50%" valign="top"><a href="docs/media/connectors.jpg"><img src="docs/media/connectors.jpg" width="100%" alt="Connectors" /></a><br /><b>Connectors.</b> Slack, Jira, GitHub and more.</td>
+  </tr>
+</table>
 
 </details>
 
