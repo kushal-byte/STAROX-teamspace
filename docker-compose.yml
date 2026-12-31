@@ -1,0 +1,39 @@
+# cp .env.example .env, add your Clerk keys, then: docker compose up --build
+name: starox-teamspace
+
+services:
+  mongo:
+    image: mongo:8
+    restart: unless-stopped
+    volumes: [mongo:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      MONGODB_URI: mongodb://mongo:27017/teamspace
+    ports: ["${PORT:-8080}:8080"]
+    depends_on:
+      mongo: { condition: service_healthy }
+
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_CLERK_PUBLISHABLE_KEY: ${VITE_CLERK_PUBLISHABLE_KEY:?Add your Clerk keys to .env - see "Get your keys" in the README}
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8080/api}
+        VITE_SOURCE_URL: ${VITE_SOURCE_URL:-https://github.com/kushal-byte/STAROX-teamspace}
+    restart: unless-stopped
+    ports: ["${WEB_PORT:-5173}:80"]
+    depends_on: [api]
+
+volumes:
+  mongo:

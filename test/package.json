@@ -1,0 +1,22 @@
+{
+  "name": "starox-teamspace-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API tests. unit/ needs nothing; db/ needs TEST_MONGODB_URI and skips itself without it.",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:unit": "vitest run unit",
+    "test:db": "vitest run db"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.7",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "web-push": "^3.6.7"
+  },
+  "license": "AGPL-3.0-only"
+}

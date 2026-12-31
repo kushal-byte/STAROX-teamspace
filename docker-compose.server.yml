@@ -1,0 +1,33 @@
+# Adds HTTPS on your own domain. In .env on the server, set:
+#   DOMAIN=team.example.com
+#   COMPOSE_FILE=docker-compose.yml:docker-compose.server.yml
+# then: docker compose up -d --build
+services:
+  api:
+    environment:
+      APP_URL: https://${DOMAIN:?Set DOMAIN in .env, for example team.example.com}
+      FRONTEND_ORIGIN: https://${DOMAIN}
+      COMPOSIO_REDIRECT_URI: https://${DOMAIN}/api/pmx/composio/callback
+      GITHUB_REDIRECT_URI: https://${DOMAIN}/api/pmx/github/callback
+      TRUST_PROXY_HOPS: 1
+    ports: !reset []
+
+  web:
+    build:
+      args:
+        VITE_API_URL: https://${DOMAIN}/api
+    ports: !reset []
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN}
+    ports: ["80:80", "443:443", "443:443/udp"]
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+    depends_on: [api, web]
+
+volumes:
+  caddy:

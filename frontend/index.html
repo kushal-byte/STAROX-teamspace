@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STAROX Teamspace</title>
+    <meta name="description" content="Plan work and talk about it in one place: boards, sprints, roadmap and team chat." />
+    <meta name="application-name" content="STAROX Teamspace" />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-cropped.png" />
+    <link rel="shortcut icon" type="image/png" href="/assets/icons/favicon-cropped.png" />
+    <link rel="apple-touch-icon" href="/assets/icons/favicon-cropped.png" />
+  </head>
+
+  <body>
+    <!-- Boot splash: painted before the JS bundle loads so the first frame is
+         never a blank page. React replaces #root's children on mount. -->
+    <style>
+      #boot-splash{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#0a0b0d;z-index:0}
+      html.light #boot-splash{background:#fff}
+      #boot-splash img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(102,214,255,.45));animation:boot-pulse 1.6s ease-in-out infinite}
+      @keyframes boot-pulse{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.04)}}
+      @media (prefers-reduced-motion:reduce){#boot-splash img{animation:none}}
+    </style>
+    <script>
+      try{var t=localStorage.getItem("starox-theme");if(t==="light")document.documentElement.classList.add("light");}catch(e){}
+    </script>
+    <div id="root"><div id="boot-splash" role="status" aria-label="Loading"><img src="/assets/images/strx.png" alt="" /></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

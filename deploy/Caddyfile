@@ -1,0 +1,12 @@
+# One address for everything. Caddy gets and renews the HTTPS certificate.
+{$DOMAIN} {
+	encode zstd gzip
+
+	@api path /api /api/* /ws/* /health
+	handle @api {
+		reverse_proxy api:8080
+	}
+	handle {
+		reverse_proxy web:80
+	}
+}

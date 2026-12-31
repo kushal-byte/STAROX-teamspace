@@ -1,0 +1,22 @@
+name: Something is broken
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see? A screenshot helps.
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options: [Ops, Wire, Sign-in, Connectors, Setup or Docker, Somewhere else]
+    validations: { required: true }
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The last lines of "docker compose logs api", if you have them. Take out any keys first.
+      render: text

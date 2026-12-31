@@ -1,0 +1,12 @@
+{
+  "name": "starox-teamspace",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "setup": "npm ci --prefix backend && npm ci --prefix frontend && npm ci --prefix test",
+    "dev": "node scripts/dev.mjs",
+    "test": "npm test --prefix frontend && npm test --prefix test",
+    "typecheck": "npm run typecheck --prefix backend && npm run typecheck --prefix frontend"
+  }
+}
