@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/hero.svg" width="100%" alt="STAROX Teamspace. Plan the work, talk about it. A typed sentence becomes a task, moves to Done for 20 points, and the team replies in chat." />
+  <a href="https://starox.space"><img src="docs/media/hero.svg" width="100%" alt="STAROX Teamspace. Plan the work, talk about it. A typed sentence becomes a task, moves to Done for 20 points, and the team replies in chat." /></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,13 @@
   <a href="#put-it-on-a-server">Put it on a server</a> ·
   <a href="#get-your-keys">Get your keys</a> ·
   <a href="#questions">Questions</a> ·
-  <a href="https://starox.space">starox.space</a>
+  <a href="#more-from-starox">More from STAROX</a>
+</p>
+
+<p align="center">
+  <a href="https://starox.space"><img src="https://img.shields.io/badge/Website-starox.space-1389d6?style=for-the-badge" alt="Website: starox.space" /></a>
+  <a href="https://www.linkedin.com/company/starox-01/"><img src="https://img.shields.io/badge/LinkedIn-Follow-0a66c2?style=for-the-badge" alt="Follow STAROX on LinkedIn" /></a>
+  <a href="https://www.instagram.com/buildwithstarox/"><img src="https://img.shields.io/badge/Instagram-Follow-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow STAROX on Instagram" /></a>
 </p>
 
 Most teams plan in one app and talk in another, then spend the day copying links between them. Teamspace puts both in one window: **Ops** for the work, **Wire** for the conversation. It's open source, and you run it yourself.
@@ -414,6 +420,17 @@ Found a bug or have an idea? [Open an issue](https://github.com/kushal-byte/STAR
 
 If Teamspace is useful to you, a ⭐ helps other teams find it.
 
+## More from STAROX
+
+Ops and Wire are two parts of [STAROX](https://starox.space), an AI workspace for product teams. The hosted version adds **Mind** for research and **Base** for documents, with no server to look after.
+
+- 🌐 **Website:** [starox.space](https://starox.space) · [Pricing](https://starox.space/pricing) · [Blog](https://starox.space/blog) · [Help](https://starox.space/help)
+- 💼 **LinkedIn:** [STAROX](https://www.linkedin.com/company/starox-01/)
+- 💬 **Telegram:** [@staroxspace](https://t.me/staroxspace)
+- 📸 **Instagram:** [@buildwithstarox](https://www.instagram.com/buildwithstarox/)
+- 🧑‍💻 **GitHub:** [STAROX-SPACE](https://github.com/STAROX-SPACE)
+- ✉️ **Email:** [hello@starox.space](mailto:hello@starox.space)
+
 ## License
 
 STAROX Teamspace is **open source** under the [GNU Affero General Public License, version 3](LICENSE) (AGPL-3.0).
@@ -428,4 +445,4 @@ This is a summary; the [license text](LICENSE) is what counts. It does not cover
 
 ---
 
-<p align="center">Ops and Wire are two parts of STAROX. Rather not host it yourself? Visit <a href="https://starox.space"><b>starox.space</b></a>.</p>
+<p align="center">Made by <a href="https://starox.space"><b>STAROX</b></a>. Rather not host it yourself? Visit <a href="https://starox.space"><b>starox.space</b></a>.</p>
